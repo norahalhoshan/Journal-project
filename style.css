@@ -1,614 +1,970 @@
 
+/* =========================
+   General
+========================= */
 
-.banner-img{
-
-
-width: 100%;
-height: 150px;
-object-fit: cover;
-display: block;
-
+.banner-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
 }
 
-body{
+body {
     margin: 0;
     background-color: #ffe4e1;
 }
 
+.container {
+    position: relative;
+}
+
+main {
+    padding-bottom: 100px;
+}
 
 
-.nav-color{
+/* =========================
+   Navbar
+========================= */
 
+.nav-color {
     background-color: #c58b84;
     width: 100%;
-    padding-inline: 10px;
     height: 100px;
+    padding: 0;
     border-radius: 10px;
 }
 
-
-
-.nav-color a{
-    text-decoration: underline;
-    font-size: 20px;
-    padding: 10px 20px;
-    font-weight: bold;
-
+.navbar-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    width: 100%;
+    gap: 15px;
 }
 
-.nav-color a:hover{
-    color: #8f3254;
+.brand-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
 }
 
-.navbar-nav{
-    gap: 100%;
-}
-
-.logo{
-    width:60px;
+.logo {
+    width: 60px;
     height: 60px;
-    background-color: rgba(224, 163, 163, 0.874) ;
+    flex-shrink: 0;
+    background-color: rgba(224, 163, 163, 0.874);
     border: 1px solid #8b6655;
     padding: 5px;
     border-radius: 10px;
 }
 
-.logo img{
+.logo img {
     width: 100%;
     height: 100%;
     object-fit: contain;
 }
 
-.brandname{
-    font-family: 'Times New Roman', Times, serif; 
-    font-weight: bold; 
+.brandname {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 30px;
+    white-space: nowrap;
+}
+
+.navbar-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 0;
+}
+
+.nav-color .nav-link {
+    text-decoration: underline;
+    font-size: 20px;
+    padding: 10px 12px;
+    font-weight: bold;
+    color: #3f201d;
+}
+
+.nav-color a:hover {
+    color: #8f3254;
+}
+
+.logout-group {
+    justify-self: end;
+}
+
+.logout-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+a .bi-box-arrow-right {
     font-size: 30px;
 }
 
 
+/* =========================
+   Main content
+========================= */
 
+main > .container {
+    isolation: isolate;
+}
 
-a .bi-box-arrow-right{
+.welcome-row,
+.home-content-row {
+    position: relative;
+    z-index: 1;
+}
 
-font-size: 30px;
+.welcome-title {
+    font-family: 'copperplate', serif;
+    font-weight: bold;
+    color: #3f201d;
+}
 
+.home-content-row {
+    margin-bottom: 3rem;
 }
 
 
-main{
-   
-    padding-bottom: 100px;
+/* =========================
+   Sparkles and decorations
+========================= */
+
+.sparkle {
+    position: absolute;
+    color: #db7a9d;
+    font-size: 32px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.8;
 }
 
-.container{
-  position: relative;
+.sparkle-big {
+    position: absolute;
+    color: #db7a9d;
+    font-size: 45px;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.8;
 }
 
-
-/* sparkles */
-
-.sparkle{
-position: absolute;
-color: #db7a9d;
-font-size: 32px;
-pointer-events: none;
-
-z-index: 10;
+.sparkle1 {
+    top: 50px;
+    left: 50px;
 }
 
-.sparkle-big{
-position: absolute;
-color: #db7a9d;
-font-size: 45px;
-pointer-events: none;
-
-z-index: 10;
+.sparkle2 {
+    top: 155px;
+    right: 32px;
+    transform: rotate(25deg);
 }
 
-.sparkle1{
-
-top: 50px;
-left: 50px;
-
+.sparkle3 {
+    top: 480px;
+    right: 50px;
+    transform: rotate(10deg);
 }
 
-
-.sparkle2{
-
-top:155px;
-right: 32px;
-transform: rotate(25deg);
-  
+.sparkle4 {
+    top: 320px;
+    left: 48%;
+    transform: rotate(-25deg);
 }
 
-
-.sparkle3{
-
-top:480px;
-right: 50px;
-transform: rotate(10deg);
-  
+.sparkle5 {
+    top: 550px;
+    right: 50px;
+    transform: rotate(25deg);
 }
 
-
-.sparkle4{
-
-  transform: rotate(-25deg);
-
-  
+.sparkle6 {
+    top: 550px;
+    left: 20px;
+    transform: rotate(120deg);
 }
 
-.sparkle5{
-
-top:550px;
-right: 50px;
-transform: rotate(25deg);
-  
-  
-}
-
-.sparkle6{
-
-top:550px;
-left: 20px;
-transform: rotate(120deg);
-  
+.sparkle7 {
+    top: 30px;
+    right: 80px;
+    transform: rotate(25deg);
 }
 
 
-.sparkle7{
+/* =========================
+   Journal entry card
+========================= */
 
-top:30px;
-right: 80px;
-transform: rotate(25deg);
-  
+.entry-head {
+    position: relative;
+    background-color: #8b9be2;
+    box-shadow: 0 1px 3px;
+}
+
+.entry-head h4 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.entry-body {
+    background-color: #feeee7;
+    height: 350px;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #9ea4c2 #e4e9ff;
+}
+
+.entry-btn {
+    background-color: #c3827b;
+    color: #efeaea;
+    width: 40%;
+    height: 40%;
+}
+
+.entry-btn:hover {
+    color: #efeaea;
+    background-color: #b53c68;
+}
+
+.delete-form {
+    width: 40%;
+    margin: 0;
+}
+
+.delete-form .entry-btn {
+    width: 100%;
+    height: auto;
 }
 
 
+/* =========================
+   Cat video
+========================= */
 
+.clock-column {
+    position: relative;
+}
 
-/* entry card head */
-.entry-head{
-position: relative;
-  background-color:#8b9be2;
-box-shadow: 0 1px 3px;
-
+.video-loop {
+    position: absolute;
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    left: -10px;
+    bottom: 210px;
 }
 
 
-.entry-head h4{
-font-family: 'Times New Roman', Times, serif; 
-   font-weight: bold; 
+/* =========================
+   Cloud image
+========================= */
+
+.clouds-img {
+    position: relative;
+    bottom: -130px;
+    right: -30px;
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
 }
 
 
-.entry-body{
+/* =========================
+   Calendar
+========================= */
 
-background-color: #feeee7;
-height: 350px; 
- overflow-y: auto;
- scrollbar-width: thin;
-scrollbar-color: #9ea4c2 #e4e9ff;
-
+.calendar {
+    background: #fff0e9;
+    border: 2px solid #E8C7D2;
+    border-radius: 15px;
+    padding: 15px;
+    width: 270px;
+    height: 300px;
+    position: relative;
+    bottom: 25px;
 }
 
-.entry-btn{
-
-  background-color: #c3827b; 
-  color: #efeaea;
-  width:  40%;
-  height: 40%;
-  
+.calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.entry-btn:hover{
-color: #efeaea;
- background-color: #b53c68;
+.direction {
+    background-color: #e4a29a;
+    font-size: 15px;
+    padding: 1px;
 }
 
-
-
-.delete-form{
-
- width: 40%;
- margin: 0;
-
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    margin-top: 10px;
+    gap: 8px;
+    text-align: center;
 }
 
-.delete-form .entry-btn{
-  width: 100%;
-  height: auto;
+.calendar-grid button {
+    border: none;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 6px;
 }
 
-
-/* cat video */
-.video-loop{
-position: absolute;
-width: 100%;
-height: 100px;
-object-fit: cover;
-border-radius: 10px;
-left: -10px;
-bottom: 210px;
-
+.calendar-grid button.today {
+    background: #dfa9bd;
 }
 
 
-
-/* cloud image */
-
-.clouds-img{
-
-position: relative;
-bottom: -130px;
-right: -30px;
-
-width: 250px;
-height: 250px;
-
-
-}
-
-
-
-
-
-
-
-
-/* Calendar */
-
-.calendar{
-
-background: #fff0e9;
-border: 2px solid #E8C7D2 ;
-border-radius: 15px;
-padding: 15px;
-width: 270px;
-height: 300px;
-position: relative;
-bottom: 25px;
-
-}
-
-.calendar-header{
-
-display: flex;
-justify-content: space-between;
-align-items: center;
-
-
-}
-
-
-.direction{
-
-background-color: #e4a29a ;
-font-size: 15px;
-padding: 1px;
-
-}
-
-
-.calendar-grid{
-
-display: grid;
-grid-template-columns: repeat(7,1fr);
-margin-top: 10px;
-gap: 8px;
-text-align: center;
-
-}
-
-.calendar-grid button{
-  border: none;
-  background: transparent;
-  border-radius: 50%;
-  cursor: pointer;
-  padding: 6px;
-}
-
-
-.calendar-grid button.today{
-  background: #dfa9bd;
-}
-
-
-
-
-
-
-
-
-
-
-/*  index php  clock*/
-
-
-
-.clock-column{
-position: relative;
-
-
-}
+/* =========================
+   Flip clock
+========================= */
 
 .mini-clock {
-  --bg-color: #b7746c;
-  --text-color: #fff;
-  --card-size: 150px;
+    --bg-color: #b7746c;
+    --text-color: #fff;
+    --card-size: 150px;
 
-
-position: relative;
-bottom: -60px;
-left: -30px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: #ffd2cd;
-  padding: 12px;
-  border-radius: 8px;
-  font-family: sans-serif;
-  width: max-content;
-  margin-top: 100px;
+    position: relative;
+    bottom: -60px;
+    left: -30px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffd2cd;
+    padding: 12px;
+    border-radius: 8px;
+    font-family: sans-serif;
+    width: max-content;
+    margin-top: 100px;
 }
 
 .flip-card {
-  width: var(--card-size);
-  height: var(--card-size);
-  background: var(--bg-color);
-  border-radius: 6px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden; /* Keeps the rolling numbers inside the card boundary */
-  
-  /* The fake split crease line */
-  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 49%, #000 50%, rgba(0,0,0,0) 51%);
+    width: var(--card-size);
+    height: var(--card-size);
+    background: var(--bg-color);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    background-image: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, 0) 49%,
+        #000 50%,
+        rgba(0, 0, 0, 0) 51%
+    );
 }
 
 .flip-card span {
-  color: var(--text-color);
-  font-size: 2rem;
-  font-weight: bold;
-  display: inline-block;
+    color: var(--text-color);
+    font-size: 2rem;
+    font-weight: bold;
+    display: inline-block;
 }
 
 .colon {
-  font-size: 2rem;
-  font-weight: bold;
-  color: #333;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #333;
 }
 
-/* 3. THE ANIMATION CLASS */
-/* When JS applies this class, the number will roll downward quickly */
+
+/* =========================
+   Clock animation
+========================= */
+
 .animate-flip {
-  animation: rollDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    animation: rollDown 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @keyframes rollDown {
-  0% {
-    transform: translateY(-100%);
-    opacity: 0;
-  }
-  50% {
-    opacity: 0.3;
-  }
-  100% {
-    transform: translateY(0);
-    opacity: 1;
-  }
+    0% {
+        transform: translateY(-100%);
+        opacity: 0;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
 
 
-/*  index php footer   */
+/* =========================
+   Footer
+========================= */
 
-footer{
-
-
-  background-color: #d49c96;
-  
+footer {
+    background-color: #d49c96;
     width: 100%;
     padding: 15px 10px;
-    
     border-radius: 10px;
     margin-top: 80px;
     min-height: unset;
-
 }
 
-
-
-
-footer h4{
-
-color: #3f201d;
-
+footer h4 {
+    color: #3f201d;
 }
 
-footer h3{
-
-color: #6e3f3d;
-
+footer h3 {
+    color: #6e3f3d;
 }
 
-footer h5{
-
-color: #824f4d;
-  font-size: 14px;
- margin-bottom: 5px;
-  text-align: center;
-
-  
+footer h5 {
+    color: #824f4d;
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-align: center;
 }
 
-
-footer a{
+footer a {
     text-decoration: none;
     font-size: 15px;
     font-weight: bold;
     color: #824f4d;
     display: block;
-    text-align:center;
+    text-align: center;
     margin-bottom: 5px;
     line-height: 1.4;
-
 }
 
-footer a:hover{
+footer a:hover {
     color: #8f3254;
 }
 
+.footer-details > .col-lg-4:nth-child(2),
+.footer-details > .col-lg-4:nth-child(3) {
+    margin-bottom: 80px;
+    border-left: 2px solid #824f4d;
+}
 
+.footer-decoration {
+    font-size: 30px;
+    color: #824f4d;
+}
 
-footer .row:nth-child(2) .col-4:nth-child(2), 
-.row:nth-child(2) .col-4:nth-child(3){
+.contact-list {
+    width: fit-content;
+    max-width: 100%;
+}
 
-margin-bottom: 80px;
-border-left: 2px solid #824f4d;
-
-
+.contact-list a {
+    overflow-wrap: anywhere;
 }
 
 
+/* =========================
+   Register and login PHP
+========================= */
 
-
-
-
-/*  Register and login php  */
-
-.login a{
+.login a {
     text-decoration: underline;
     font-size: 15px;
     padding: 10px 20px;
     font-weight: bold;
-
 }
 
-.login a:hover{
+.login a:hover {
     color: #8f3254;
 }
 
-
-.register-page{
+.register-page {
     background-color: #c58b84;
 }
 
+.loginerror {
+    color: red;
+}
 
-.loginerror{
+.loginReg {
+    width: 50%;
+    background-color: #b16750;
+    color: #efeaea;
+}
 
+.loginReg:hover {
+    color: #efeaea;
+    background-color: #cf4678;
+}
 
-  color: red;
+#regbtn:disabled {
+    opacity: 0.5;
+}
+
+#regbtn:enabled {
+    opacity: 1;
 }
 
 
-.loginReg{
+/* =========================
+   Add and edit PHP
+========================= */
 
-  width:  50%; 
-  background-color: #b16750; 
-  color: #efeaea;
+.addEdit-page {
+    font-family: 'copperplate', serif;
+    color: #3f201d;
+    font-size: 20px;
+    background-color: #daa39d;
+}
+
+.addEdit-page h2 {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.addEdit-btn {
+    background-color: #ba594e;
+    color: #efeaea;
+}
+
+.addEdit-btn:hover {
+    color: #efeaea;
+    background-color: #b53c68;
 }
 
 
-.loginReg:hover{
-color: #efeaea;
- background-color: #cf4678;
- 
+/* =========================
+   About PHP
+========================= */
+
+.about-con {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.about-title {
+    font-family: 'copperplate', serif;
+    font-weight: bold;
+    color: #3f201d;
+    font-size: 70px;
+    margin-top: 150px;
+    text-decoration: underline;
+}
+
+.about-names {
+    font-family: 'copperplate', serif;
+    font-weight: bold;
+    color: #3f201d;
+    font-size: 25px;
+}
+
+.about-text {
+    font-family: 'copperplate', serif;
+    font-weight: bold;
+    color: #3f201d;
+    font-size: 20px;
+    margin-top: 50px;
+    width: 20%;
+    margin-bottom: 30px;
 }
 
 
-#regbtn:disabled{
-  opacity: 0.5;
+/* =========================
+   Tablet and smaller screens
+========================= */
+
+@media (max-width: 991.98px) {
+
+    /* Banner */
+
+    .banner-img {
+        height: 120px;
+    }
+
+
+    /* Navbar */
+
+    .nav-color {
+        height: auto;
+        padding: 8px 0;
+    }
+
+    .navbar-layout {
+        grid-template-columns: minmax(0, 1fr) auto;
+        grid-template-areas:
+            "brand logout"
+            "links links";
+        row-gap: 2px;
+    }
+
+    .brand-group {
+        grid-area: brand;
+        gap: 8px;
+    }
+
+    .logout-group {
+        grid-area: logout;
+        justify-self: end;
+    }
+
+    .navbar-nav {
+        grid-area: links;
+        justify-self: center;
+        gap: 0.5rem;
+        flex-wrap: nowrap;
+    }
+
+    .brandname {
+        font-size: 22px;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+
+    .nav-color .navbar-nav .nav-link {
+        font-size: 15px;
+        padding: 5px 8px;
+        white-space: nowrap;
+    }
+
+    .logout-link {
+        font-size: 14px;
+        padding: 5px 6px;
+    }
+
+    .logout-link .bi-box-arrow-right {
+        font-size: 20px;
+    }
+
+
+    /* Main content spacing */
+
+    .welcome-row > div {
+        margin-top: 2rem !important;
+    }
+
+    .home-content-row {
+        margin-top: 1.5rem;
+        row-gap: 2rem;
+    }
+
+
+    /* Decorations */
+
+    .sparkle {
+        font-size: 26px;
+    }
+
+    .sparkle-big {
+        font-size: 34px;
+    }
+
+    .sparkle1 {
+        top: 25px;
+        left: 15px;
+    }
+
+    .sparkle2 {
+        top: 200px;
+        right: 15px;
+    }
+
+    .sparkle3,
+    .sparkle5,
+    .sparkle7 {
+        display: none;
+    }
+
+    .sparkle4 {
+        top: 500px;
+        left: 15px;
+    }
+
+    .sparkle6 {
+        top: 850px;
+        left: auto;
+        right: 15px;
+    }
+
+
+    /* Cloud image */
+
+    .cloud-column {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .clouds-img {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        display: block;
+        width: min(250px, 100%);
+        height: auto;
+        margin: 10px auto;
+    }
+
+
+    /* Cat video */
+
+    .video-loop {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        display: block;
+        width: 100%;
+        max-width: 260px;
+        height: 100px;
+        margin: 0 auto 15px;
+    }
+
+
+    /* Clock */
+
+    .clock-column {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .mini-clock {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        --card-size: clamp(90px, 15vw, 130px);
+        margin: 0 auto;
+        max-width: 100%;
+    }
+
+
+    /* Calendar */
+
+    .calendar-column {
+        display: flex;
+        justify-content: center;
+    }
+
+    .calendar {
+        width: min(270px, 100%);
+        bottom: auto;
+        margin: 10px auto;
+    }
+
+
+    /* Entry buttons */
+
+    .entry-body .d-flex > a,
+    .entry-body .d-flex > form {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .entry-body .entry-btn {
+        width: 100%;
+        height: auto;
+        white-space: nowrap;
+        padding: 7px 3px;
+        font-size: 14px;
+    }
+
+    .delete-form {
+        width: auto;
+    }
+
+
+    /* Footer */
+
+    .footer-details > [class*="col-"] {
+        border-left: none;
+        margin-bottom: 20px;
+    }
+
+    footer {
+        margin-top: 35px;
+    }
+
 }
 
-#regbtn:enabled{
-  opacity: 1;
+
+/* =========================
+   Phones
+========================= */
+
+@media (max-width: 575.98px) {
+
+    /* Banner */
+
+    .banner-img {
+        height: 100px;
+    }
+
+
+    /* Navbar */
+
+    .nav-color {
+        padding: 7px 0;
+        border-radius: 0 0 10px 10px;
+    }
+
+    .navbar-layout {
+        column-gap: 5px;
+        row-gap: 3px;
+    }
+
+    .brand-group {
+        gap: 7px;
+    }
+
+    .logo {
+        width: 38px;
+        height: 38px;
+        padding: 3px;
+    }
+
+    .brandname {
+        font-size: 18px;
+    }
+
+    .nav-color .navbar-nav {
+        gap: 0.2rem;
+    }
+
+    .nav-color .navbar-nav .nav-link {
+        font-size: 14px;
+        padding: 4px 6px;
+    }
+
+    .logout-link {
+        font-size: 13px;
+        gap: 4px;
+        padding: 4px;
+    }
+
+    .logout-link .bi-box-arrow-right {
+        font-size: 18px;
+    }
+
+
+    /* Welcome heading */
+
+    .welcome-title {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+    }
+
+    .welcome-row > div {
+        margin-top: 1.5rem !important;
+    }
+
+
+    /* Decorations: fewer and smaller on phones */
+
+    .sparkle2,
+    .sparkle3,
+    .sparkle4,
+    .sparkle5,
+    .sparkle7 {
+        display: none;
+    }
+
+    .sparkle1 {
+        top: 10px;
+        left: 8px;
+        font-size: 20px;
+    }
+
+    .sparkle6 {
+        top: 550px;
+        left: auto;
+        right: 8px;
+        font-size: 20px;
+    }
+
+
+    /* Journal card */
+
+    .entry-body {
+        height: 350px;
+    }
+
+    .entry-body .d-flex {
+        gap: 6px !important;
+    }
+
+    .entry-body .entry-btn {
+        font-size: 13px;
+        padding: 7px 2px;
+    }
+
+
+    /* Main content spacing */
+
+    .home-content-row {
+        margin-top: 1rem;
+        row-gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .clouds-img {
+        width: min(230px, 85vw);
+        margin: 5px auto 15px;
+    }
+
+    .mini-clock {
+        --card-size: clamp(85px, 24vw, 110px);
+        padding: 8px;
+        gap: 5px;
+    }
+
+    .flip-card span {
+        font-size: 1.6rem;
+    }
+
+    .colon {
+        font-size: 1.5rem;
+    }
+
+    .calendar {
+        width: min(270px, 100%);
+        margin: 5px auto 15px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        margin-top: 25px;
+        padding: 15px 10px;
+    }
+
+    .footer-decoration {
+        font-size: 23px;
+    }
+
+    footer .contact-list {
+        width: fit-content;
+        max-width: 100%;
+        margin: 0 auto;
+    }
+
+    footer .contact-list a {
+        font-size: 13px;
+    }
+
+    main {
+        padding-bottom: 40px;
+    }
+
 }
-
-
-/*  add php  */
-
-
-.addEdit-page{
-
-font-family: 'copperplate', serif; 
-color: #3f201d; 
-font-size: 20px;
- background-color: #daa39d;
-
-}
-
-.addEdit-page h2{
-  font-weight: bold; 
-  text-decoration: underline;
-}
-
-.addEdit-btn{
-
-background-color: #ba594e; 
-color: #efeaea;
-
-}
-
-.addEdit-btn:hover{
-
-color: #efeaea;
- background-color: #b53c68;
-
-}
-
-
-
-
-
-
-/*  about php  */
-
-
-
-
-.about-con{
-
-display: flex;
-flex-direction: column;
-gap: 40px;
-
-
-}
-
-.about-title{
-
-
-font-family: 'copperplate', serif; 
-font-weight: bold;
- color: #3f201d;
-  font-size: 70px; 
-  margin-top: 150px;
-  text-decoration:underline;
-
-}
-
-
-
-.about-names{
-font-family: 'copperplate', serif; 
-font-weight: bold;
- color: #3f201d;
-font-size: 25px;
-
-}
-
-
-.about-text{
-
-font-family: 'copperplate', serif; 
-font-weight: bold;
- color: #3f201d;
-  font-size: 20px; 
-  margin-top: 50px;
-  width: 20%;
-  margin-bottom: 30px;
-
-
-}
-
-
